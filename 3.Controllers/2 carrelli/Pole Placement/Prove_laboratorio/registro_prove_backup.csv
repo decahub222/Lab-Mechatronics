@@ -1,0 +1,2 @@
+N,DateTime,Model,File,Ref_mm,uSat,IntLimit,Poles,K_aug,OS1_pct,ts1_s,ess1_mm,max1_mm,OS2_pct,ts2_s,ess2_mm,uMax,nSat,Specs_x1,NearStops,Note
+5,2026-10-22 09:51:19,PolePlacement_massa1SIMGIO,PP1_r05_2026-10-22.mat,20,0.5,0.5,[-10.8+14.4i -10.8-14.4i -12],[0.3582 2.0316 -52.2967],10.77763235095,0.62,0.000212388064847052,22.15552647019,NaN,NaN,NaN,0.143229834615972,0,OS NO | ts NO | ess OK | u OK,0,none
